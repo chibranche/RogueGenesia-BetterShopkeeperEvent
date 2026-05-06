@@ -1,6 +1,6 @@
 # Better Shopkeeper Event
 
-A mod for [Rogue Genesia](https://store.steampowered.com/app/2089120/Rogue_Genesia/)
+A mod for Rogue Genesia
 that tweaks the Shopkeeper Investment event in Rog Mode:
 
 - **Adjustable rarity multiplier** (1× to 10×) — make the event appear more often.
@@ -89,10 +89,4 @@ Two Harmony **prefix** patches that fully replace the vanilla logic:
 
 The Black Market shopkeeper (`RGUtils.GetShopKeeperBlackMarketInvestmentDiscount`)
 is a separate system and is **not** modified by this mod.
-
-## Steam Workshop
-
-Once built and tested locally, upload from the in-game mod manager:
-*Mods → select this mod → Upload to Workshop*. The first upload reserves a
-Workshop ID and writes it back into `ModInfo.rgmod` — commit the updated file
-so future uploads target the same Workshop entry.
+is a separate system and is **not** modified by this mod.
