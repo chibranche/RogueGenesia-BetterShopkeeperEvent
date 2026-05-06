@@ -1,0 +1,15 @@
+{
+  "Name": "BetterShopkeeperEvent",
+  "Author": "chibranche",
+  "Version": "0.1.0",
+  "WorkshopID": "",
+  "DisplayedName": [
+    { "Key": "en", "Value": "Better Shopkeeper Event" }
+  ],
+  "DisplayedDescription": [
+    { "Key": "en", "Value": "Tweaks the Shopkeeper Investment event in Rog Mode. Adjustable rarity multiplier (1x-10x), adjustable max discount cap, and the event can now trigger when playing as the Shopkeeper." }
+  ],
+  "HardDependencies": [],
+  "SoftDependencies": [],
+  "Tags": []
+}
